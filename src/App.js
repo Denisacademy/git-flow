@@ -26,3 +26,5 @@ function App() {
 }
 
 export default App;
+/*To cancel git add .  git restore --staged .
+ */
